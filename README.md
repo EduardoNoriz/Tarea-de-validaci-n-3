@@ -29,7 +29,7 @@ algoritmo_genetico/
 ├── operadores_geneticos.py     # Operadores de cruce y mutación
 ├── main.py                     # Programa principal
 ├── test_algoritmo_genetico.py  # Pruebas unitarias
-└── requirements.txt            # Dependencias
+└── README         
 
 ## Dependencias
 
